@@ -34,7 +34,7 @@ class GameBody extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.center,
       children: [
         const Spacer(),
-        // optional header
+        // optional header for two player mode
         if (header != null) header!,
         const SizedBox(height: 20),
         Expanded(
